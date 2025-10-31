@@ -1,0 +1,30 @@
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env
+.env.local
+
+# Local Configuration
+*.local.json
+local/
+temp/
+tmp/
+
+# Build and Output
+build/
+dist/
+*.pyc
+__pycache__/
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# OS Files
+.DS_Store
+Thumbs.db

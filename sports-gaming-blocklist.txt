@@ -1,0 +1,218 @@
+# Pi-Hole Blocklist for Sports and Gaming Sites
+# This blocklist blocks popular sports streaming, gaming platforms, and related services
+# Last updated: 2025-10-31
+# Format: One domain per line (compatible with Pi-hole's adlist format)
+
+# Major Gaming Platforms
+steam.com
+steampowered.com
+steamcommunity.com
+steamserver.net
+steamcdn-a.akamaihd.net
+epicgames.com
+epicgames.io
+launcher.epicgames.com
+eoscdn.akamaized.net
+epicgames-api.com
+
+# Console Gaming Platforms
+playstation.com
+sony.com
+psn.dl.playstation.net
+playstation.net
+activate.playstation.net
+xbox.com
+xboxlive.com
+xboxlive.de
+xboxlive.fr
+xboxlive.it
+xboxlive.es
+xbox.co.uk
+live.xbox.com
+xbox360.co.uk
+xboxlivegold.com
+xboxservices.com
+nintendo.com
+nintendoswitch.com
+eshop.nintendo.com
+
+# Game Launchers and Platforms
+origin.com
+origin.cn
+oriongames.com
+ea.com
+eapink.com
+ubisoft.com
+ubisoftconnect.com
+uplaycdn.com
+blizzard.com
+activision.com
+activisionblizzard.com
+
+# Gaming Content and Streaming
+twitch.tv
+twitchcdn.net
+twitchext.net
+twitchassets.com
+twitchmetrics.net
+jtvnw.net
+kraken.twitch.tv
+tmi.twitch.tv
+streamer.twitch.tv
+discord.com
+discordapp.com
+discordcdn.com
+discordstatus.com
+discordmetrics.com
+discordapp.net
+dlive.tv
+kick.com
+
+# Video Streaming Platforms with Gaming
+youtube.com
+youtube-nocookie.com
+youtubecdn.com
+youtu.be
+m.youtube.com
+gaming.youtube.com
+youtube.googleapis.com
+ytimg.com
+yt.be
+
+# Sports Streaming Services
+espn.com
+espncdn.com
+espn.go.com
+espnplus.com
+nfl.com
+nflcdn.com
+nflxsnmedia.com
+nba.com
+nbacdn.com
+mlb.com
+mlbam.media
+mlbstatic.com
+nhl.com
+nhlstatic.com
+nhlcdn.com
+nhl.com.br
+foxsports.com
+foxsports.es
+foxsports.it
+fs1.com
+fox.com
+foxcdn.com
+foxdcn.com
+
+# International Sports Streaming
+dazn.com
+dazn.com.br
+dazn.ca
+dazn.de
+dazn.es
+dazn.it
+dazn.fr
+dazn.com.au
+paramountplus.com
+cbssports.com
+cbsinteractive.com
+cbsstatic.com
+hulu.com
+disneyplus.com
+peacocktv.com
+nbcsports.com
+nbcsportsgold.com
+nbcsports.com.br
+
+# Football and Soccer
+livesoccertv.com
+foxsoccer.com
+bleacherreport.com
+br.com
+brsports.com
+sofifa.com
+futhead.com
+
+# Gaming Community and Information
+ign.com
+gamespot.com
+metacritic.com
+gamereleases.com
+gamefaqs.com
+gamer-network.net
+curse.com
+wowhead.com
+wowinterface.com
+
+# Game-Specific Communities
+diablo.com
+wow.com
+worldofwarcraft.com
+overwatch.com
+hearthstone.com
+starcraft.com
+priconne.jp
+
+# Asian Gaming Platforms
+nexon.com
+ncsoft.com
+kingsoft.com
+kingsoftgames.com
+
+# Mobile Gaming and AR
+pokemon.com
+pokemongo.com
+pogo.com
+pokemoncenter.com
+nianticlabs.com
+zynga.com
+
+# Roblox
+roblox.com
+robloxcdn.com
+rbxcdn.com
+rbxspeech.com
+
+# Minecraft
+minecraft.net
+minecraftforge.net
+launcher.mojang.com
+mojang.com
+
+# Fortnite and Epic
+fortnite.com
+
+# Esports and Competitive Gaming
+esports.com
+esl.tv
+dreamhack.se
+gamesense.pub
+liquipedia.net
+esportsearnings.com
+esportsmedia.co.uk
+gnawrs.com
+
+# Gaming Hardware and Peripherals
+razer.com
+corsair.com
+steelseries.com
+logitech.com
+hyperx.com
+
+# Gambling and Betting (Sports Related)
+bet365.com
+bet365.co.uk
+betfair.com
+draftkings.com
+fanduel.com
+caesars.com
+mgmresorts.com
+pointsbet.com
+barstoolsports.com
+
+# Casino Gaming
+casino.com
+888casino.com
+betonline.ag
+jackpot.com
+partycasino.com
